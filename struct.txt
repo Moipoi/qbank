@@ -1,0 +1,13 @@
+math-question-bank/
+├── main.py                 # 程序入口
+├── models.py               # 数据库模型
+├── database.py             # 数据库连接与初始化
+├── ui/                     # 界面模块（可拆分）
+│   ├── main_window.py
+│   └── problem_detail.py
+├── templates/
+│   └── exam.tex.j2         # LaTeX 试卷模板
+├── data/
+│   └── questions.db        # SQLite 数据库（自动生成）
+└── utils/
+    └── latex_preview.py    # （可选）LaTeX 渲染预览

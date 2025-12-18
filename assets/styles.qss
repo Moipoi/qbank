@@ -1,0 +1,98 @@
+/* 主窗口背景色 */
+QMainWindow {
+    background-color: #eef2f7;
+}
+
+/* 全局字体大小 */
+QWidget {
+    font-size: 14px;
+}
+
+/* 按钮样式 */
+QPushButton {
+    background-color: #4a6cf7; /* 蓝紫色背景 */
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px; /* 圆角按钮 */
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #3a5bf5; /* 鼠标悬停时稍深一点的蓝 */
+}
+
+QPushButton:pressed {
+    background-color: #2a4ae0; /* 按下时更深的蓝 */
+}
+
+/* 输入框样式 */
+QLineEdit, QTextEdit {
+    border: 1px solid #d1d8e0;
+    border-radius: 8px;
+    padding: 6px;
+    background-color: white;
+}
+
+/* 标签样式 */
+QLabel {
+    color: #333;
+}
+
+/* 列表/树控件 */
+QTreeWidget, QListWidget {
+    border: 1px solid #d1d8e0;
+    border-radius: 8px;
+    padding: 4px;
+    background-color: white;
+}
+
+/* 表格视图 */
+QTableView {
+    border: 1px solid #d1d8e0;
+    border-radius: 8px;
+    background-color: white;
+}
+
+/* 表头样式 */
+QHeaderView::section {
+    background-color: #4a6cf7;
+    color: white;
+    padding: 4px;
+    border: none;
+    border-right: 1px solid #d1d8e0;
+    border-bottom: 1px solid #d1d8e0;
+    border-radius: 0;
+}
+
+/* 组合框 */
+QComboBox {
+    border: 1px solid #d1d8e0;
+    border-radius: 8px;
+    padding: 4px;
+    background-color: white;
+}
+
+QComboBox::drop-down {
+    border-left: 1px solid #d1d8e0;
+    width: 20px;
+}
+
+/* 卡片样式 */
+QWidget[card="true"] {
+    background-color: white;
+    border: 1px solid #d1d8e0;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, .1);
+    margin: 8px;
+    padding: 16px;
+}
+
+QPushButton#clearFilterButton {
+    background-color: #95a5a6;
+    color: white;
+    border: none;
+    padding: 4px 12px;
+    border-radius: 6;
+    font-size: 12px;
+}

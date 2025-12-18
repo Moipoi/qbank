@@ -1,0 +1,14 @@
+% templates/exam.tex.j2
+\documentclass[12pt]{exam}
+\usepackage{ctex} % 支持中文（如需）
+\usepackage{amsmath, amssymb}
+\begin{document}
+\begin{questions}
+{% for p in problems %}
+\question ${{ p.content_latex | safe }}$
+\begin{solution}
+${{ p.solution_latex | safe }}$
+\end{solution}
+{% endfor %}
+\end{questions}
+\end{document}
